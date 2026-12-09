@@ -14,7 +14,11 @@ def fibonacci(n):
     if n == 1:
         return 1
     return fibonacci(n - 1) + fibonacci(n - 2)
+<<<<<<< Updated upstream
 
+=======
+ 
+>>>>>>> Stashed changes
 
 # Base case: sum up to 0 is 0. Recursive call: n + sum_numbers(n-1).
 def sum_numbers(n):

@@ -3,3 +3,7 @@
 2026-003|Taylor Reyes|IV-BSIT B|91.25
 2026-004|Alex Santos|IV-BSIT B|85.75
 2026-005|Sam Lee|IV-BSIT B|89.00
+<<<<<<< Updated upstream
+=======
+ 
+>>>>>>> Stashed changes

@@ -16,7 +16,11 @@ class Student:
             return False
         self.__grade = float(grade)
         return True
+<<<<<<< Updated upstream
 
+=======
+ 
+>>>>>>> Stashed changes
     def update_name(self, new_name):
         if new_name.strip():
             self.name = new_name.strip()

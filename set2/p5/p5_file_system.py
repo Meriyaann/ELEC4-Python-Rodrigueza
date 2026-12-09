@@ -4,7 +4,11 @@ from pathlib import Path
 
 FILE_NAME = Path(__file__).with_name("students.txt")
 
+<<<<<<< Updated upstream
 
+=======
+ 
+>>>>>>> Stashed changes
 def load_records():
     records = []
     try:
