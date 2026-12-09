@@ -17,7 +17,11 @@ class Student(Person):
     def introduce(self):
         print(f"Student: {self.name}, age {self.age}, course {self.course}.")
 
+<<<<<<< Updated upstream
 
+=======
+ 
+>>>>>>> Stashed changes
 class Teacher(Person):
     def __init__(self, name, age, subject):
         super().__init__(name, age)
