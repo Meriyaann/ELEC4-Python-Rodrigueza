@@ -2,7 +2,7 @@
 
 def enter_grades():
     grades = []
-    while True:
+    while True: 
         raw = input("Enter a grade (0-100), or 'done': ").strip()
         if raw.lower() == "done":
             if grades:
